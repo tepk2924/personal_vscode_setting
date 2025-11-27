@@ -1,0 +1,16 @@
+{
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {"scope" : "comment","settings": {"fontStyle": "italic"}},
+            {"scope" : "entity.name.type.class","settings": {"foreground": "#00aa00"}},
+            {"scope" : "entity.name.type.enum","settings": {"foreground": "#37e402"}},
+            {"scope" : "storage.type.class","settings": {"foreground": "#0f74c7"}},
+            {"scope" : "entity.name.namespace","settings": {"foreground": "#009900"}},
+            {"scope" : "support.function.magic.python","settings": {"foreground": "#e6bb5e"}},
+            {"scope" : "storage.type.format","settings": {"foreground": "#ab94ff"}},
+            {"scope" : "constant.numeric.bin.python","settings": {"foreground": "#ab94ff"}},
+            {"scope" : "constant.numeric.oct.python","settings": {"foreground": "#3f0bfd"}},
+            {"scope" : "constant.numeric.hex.python","settings": {"foreground": "#8d6dff"}},
+        ]
+    }
+}
